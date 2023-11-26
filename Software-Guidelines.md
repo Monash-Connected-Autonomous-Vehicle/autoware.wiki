@@ -16,7 +16,7 @@ Make sure your descriptions are useful.
 
 ### Branching
 
-- Branches will be prefixed with the stack/category it is purposed for, followed by the specific package it is purposed for, followed by the task/issue being worked on
+- Branches will be prefixed with the stack/category it revolves around, followed by the specific package you are working in, followed by the task/issue being worked on
 - Separate these with a forward slash
 - Use lower camel case for branching names
 
