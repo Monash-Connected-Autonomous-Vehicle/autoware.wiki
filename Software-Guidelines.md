@@ -6,7 +6,7 @@
 
 We will be using the [conventional commit specification](https://www.conventionalcommits.org/en/v1.0.0/) as a reference on how to write proper commit messages. Read it in it's entirety before making contributions. 
 
-As a rough guideline, what we expect is for commits to be prefixed with a type, followed by a description. For example:
+As a rough guideline, what we expect is for commits to be prefixed with a type, followed by a colon and space, followed by a description. For example:
 
 - `feat: added sensing.py launch file`
 - `fix: added missing dependency to dependencies.xml`
