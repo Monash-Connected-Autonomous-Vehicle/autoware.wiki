@@ -1,6 +1,9 @@
-# Git
+# Github
 
 Make sure your commit messages are useful. Do not just do messages like `bug fix`, or `change`.
+
+## Conventions
+Branches: {category}/{package} e.g. sensing/pointcloud_preprocessor
 
 # Discussions
 
