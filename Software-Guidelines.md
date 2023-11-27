@@ -2,6 +2,10 @@
 
 ## Conventions
 
+- [PEP8 Python conventions](https://peps.python.org/pep-0008/) (Custom line length is an option) by [Ruff](https://github.com/astral-sh/ruff) linter 
+- Documentation: File header, docstrings, references, maintainers and editors
+
+
 ### Commits
 
 We will be using the [conventional commit specification](https://www.conventionalcommits.org/en/v1.0.0/) as a reference on how to write proper commit messages. Read it in it's entirety before making contributions. 
