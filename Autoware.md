@@ -11,6 +11,7 @@ Follow [these](https://tier4.github.io/AWSIM/GettingStarted/QuickStartDemo/#star
 ### Running Autoware
 `cd ~/autoware && source install/setup.bash
 ros2 launch autoware_launch e2e_simulator.launch.xml vehicle_model:=sample_vehicle sensor_model:=awsim_sensor_kit map_path:=/home/mcav/autoware_map/`
+
 (the e2e_simulator.launch.xml file is specifically for AWSIM)
 
 ## CARLA
