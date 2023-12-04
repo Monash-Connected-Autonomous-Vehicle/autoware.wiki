@@ -9,5 +9,5 @@ Autoware is the world's largest open-source project for self driving. We are usi
 ***
 **Developer Documentation**
 
-- Autoware installation/running instructions
-- MCAV Software Requirements
+- [Autoware installation/running instructions](https://github.com/Monash-Connected-Autonomous-Vehicle/autoware/wiki/Autoware)
+- [MCAV Software Requirements](https://github.com/Monash-Connected-Autonomous-Vehicle/autoware/wiki/Software-Requirements)
