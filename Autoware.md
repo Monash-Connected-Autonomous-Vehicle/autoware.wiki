@@ -1,18 +1,27 @@
 # Docker Installation
-We have a working docker setup to build Autoware. Autoware can then be run from outside or within the docker container.
-It is currently set up on the Beast. See this [issue](https://github.com/orgs/Monash-Connected-Autonomous-Vehicle/projects/8/views/13?pane=issue&itemId=39596743).
+The easiest way to install Autoware is through their [Docker Installation](https://autowarefoundation.github.io/autoware-documentation/main/installation/autoware/docker-installation-devel/).
 
-To set it up on another computer follow these [instructions](https://autowarefoundation.github.io/autoware-documentation/main/installation/autoware/docker-installation-devel/).
+Autoware is currently installed on:
+* The Beast
+* The Beauty
 
-# Running Autoware with Simulators
-## AWSIM
-Follow [these](https://tier4.github.io/AWSIM/GettingStarted/QuickStartDemo/#start-the-demo) steps for installing and launching AWSIM.
-
-### Running Autoware
 `cd ~/autoware && source install/setup.bash
 ros2 launch autoware_launch e2e_simulator.launch.xml vehicle_model:=sample_vehicle sensor_model:=awsim_sensor_kit map_path:=/home/mcav/autoware_map/`
 
-(the e2e_simulator.launch.xml file is specifically for AWSIM)
+# Simulators
+## AWSIM
+### [Quick Start Demo](https://tier4.github.io/AWSIM/GettingStarted/QuickStartDemo/)
+The Beauty has AWSIM installed with the Quick Start Demo.
+
+`cd AWSIM
+./AWSIM_Demo_x86`
+
+### Unity Project
+The Beast has AWSIM installed with the Unity Project. This allows for more customized development rather than the Quick Start demo.
+
+To run:
+`~/Unity/Hub/Editor/2021.1.7f1/Editor/Unity -projectPath .`
+Make sure to not source ROS2 first!
 
 ## CARLA
-Still a work in progress. See this [issue](https://github.com/orgs/Monash-Connected-Autonomous-Vehicle/projects/8/views/15?pane=issue&itemId=44231187).
+WIP. See this [issue](https://github.com/orgs/Monash-Connected-Autonomous-Vehicle/projects/8/views/15?pane=issue&itemId=44231187).
