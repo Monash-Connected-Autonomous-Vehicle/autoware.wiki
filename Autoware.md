@@ -10,7 +10,9 @@ Autoware is currently installed on:
 Run the simulator first. Then:
 
 `rocker --nvidia --x11 --user --volume $HOME/autoware --volume $HOME/autoware_map -- ghcr.io/autowarefoundation/autoware-universe:latest-cuda`
+
 `cd ~/autoware && source install/setup.bash`
+
 `ros2 launch autoware_launch e2e_simulator.launch.xml vehicle_model:=sample_vehicle sensor_model:=awsim_sensor_kit map_path:=/home/mcav/autoware_map/`
 
 The launch file will be specific to the simulator you are running. 
