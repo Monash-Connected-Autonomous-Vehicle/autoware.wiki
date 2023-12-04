@@ -29,7 +29,7 @@ The Beauty has AWSIM installed with the Quick Start Demo.
 The Beast has AWSIM installed with the Unity Project. This allows for more customized development rather than the Quick Start demo.
 
 To run:
-`~/Unity/Hub/Editor/2021.1.7f1/Editor/Unity -projectPath .`
+`~/Unity/Hub/Editor/2021.1.7f1/Editor/Unity -projectPath .` Then, press play.
 Make sure to not source ROS2 first!
 
 ## CARLA
