@@ -25,6 +25,7 @@ Make sure:
 The Beauty has AWSIM installed with the Quick Start Demo.
 
 `cd AWSIM`
+
 `./AWSIM_Demo_x86`
 
 ### [Unity Project](https://tier4.github.io/AWSIM/GettingStarted/SetupUnityProject/)
