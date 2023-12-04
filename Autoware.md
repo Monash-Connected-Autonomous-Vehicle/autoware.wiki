@@ -14,8 +14,9 @@ Run the simulator first. Then:
 `cd ~/autoware && source install/setup.bash`
 
 `ros2 launch autoware_launch e2e_simulator.launch.xml vehicle_model:=sample_vehicle sensor_model:=awsim_sensor_kit map_path:=/home/mcav/autoware_map/`
-
-The launch file will be specific to the simulator you are running. 
+Make sure:
+* The launch file is correct for the simulator you are running. 
+* the map directory is correct
 
 # Simulators
 ## AWSIM
