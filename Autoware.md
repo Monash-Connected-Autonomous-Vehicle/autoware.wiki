@@ -1,4 +1,3 @@
-# Autoware 
 ## Docker Installation
 The easiest way to install Autoware is through their [Docker Installation](https://autowarefoundation.github.io/autoware-documentation/main/installation/autoware/docker-installation-devel/).
 
