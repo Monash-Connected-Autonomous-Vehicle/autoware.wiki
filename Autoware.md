@@ -5,29 +5,17 @@ Autoware is currently installed on:
 * The Beast
 * The Beauty
 
-## Running
-Run the simulator first. Then:
-
-`rocker --nvidia --x11 --user --volume $HOME/autoware --volume $HOME/autoware_map -- ghcr.io/autowarefoundation/autoware-universe:latest-cuda`
-
-`cd ~/autoware && source install/setup.bash`
-
-`ros2 launch autoware_launch e2e_simulator.launch.xml vehicle_model:=sample_vehicle sensor_model:=awsim_sensor_kit map_path:=/home/mcav/autoware_map/`
-
-Make sure:
-* The launch file is correct for the simulator you are running. 
-* the map directory is correct
-
-# Simulators
-## AWSIM
-### [Quick Start Demo](https://tier4.github.io/AWSIM/GettingStarted/QuickStartDemo/)
+## Running Autoware inside Simulation
+Run the simulator first. 
+### AWSIM
+[**Quick Start Demo**](https://tier4.github.io/AWSIM/GettingStarted/QuickStartDemo/)
 The Beauty has AWSIM installed with the Quick Start Demo.
 
 `cd AWSIM`
 
 `./AWSIM_Demo_x86`
 
-### [Unity Project](https://tier4.github.io/AWSIM/GettingStarted/SetupUnityProject/)
+[***Unity Project***](https://tier4.github.io/AWSIM/GettingStarted/SetupUnityProject/)
 The Beast has AWSIM installed with the Unity Project. This allows for more customized development rather than the Quick Start demo.
 
 To run:
@@ -35,5 +23,24 @@ To run:
 Then, press play.
 Make sure to not source ROS2 first!
 
-## CARLA
+### CARLA
 WIP. See this [issue](https://github.com/orgs/Monash-Connected-Autonomous-Vehicle/projects/8/views/15?pane=issue&itemId=44231187).
+
+Now, run Autoware.
+Enter the docker container. Note that <map_path> will vary depending on what map you are trying to load and what simulator you are trying to use. For instance, if you are using AWSIM, then `<map_path>` will be `maps/awsim_map`. The <map_path> should contain a .osm and .pcd file.
+`rocker --nvidia --x11 --user --volume $HOME/autoware --volume $HOME/<map_path> -- ghcr.io/autowarefoundation/autoware-universe:latest-cuda`
+
+Once inside the docker container, you should see a `~/autoware` directory and a directory for the map which you mounted.
+`cd ~/autoware && source install/setup.bash`
+
+Run Autoware. Note: 
+* <launch_file> will vary depending on what simulator you are using. For instance, if you using AWSIM, <launch_file> will be `e2e_simulator.launch.xml`.
+* <map_path> will vary depending on what map you are trying to use and what the path is. As of 05-12-23 on the Beast using AWSIM, <map_path> should be `/home/mcav/maps/awsim_map`.
+
+`ros2 launch autoware_launch <launch_file> vehicle_model:=sample_vehicle sensor_model:=awsim_sensor_kit map_path:=/home/mcav/autoware_map/`
+
+Make sure:
+* The launch file is correct for the simulator you are running. 
+* the map directory is correct
+
+# Simulators
