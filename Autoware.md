@@ -54,3 +54,15 @@ _**Run Autoware:**_
 Note: 
 * `<launch_file>` will vary depending on what simulator you are using. For instance, if you using AWSIM, `<launch_file>` will be `e2e_simulator.launch.xml`.
 * `<map_path>` will vary depending on what map you are trying to use and what the path is. As of 05-12-23 on the Beast using AWSIM, `<map_path>` should be `/home/mcav/maps/awsim_map`.
+
+# Troubleshooting
+
+**There is no map visible in RVIZ??**
+
+This is most likely because the map directory is invalid. Make sure that `<map_path>` points to an absolute directory which contains a .osm file (vector map) and a .pcd file (pointcloud map).
+
+**I am getting errors with ROS2 and missing dependencies??**
+
+This is probably because you are trying to run autoware outside of the docker container. Make sure to first complete this step:
+`rocker --nvidia --x11 --user --volume $HOME/autoware --volume <map_path> -- ghcr.io/autowarefoundation/autoware-universe:latest-cuda`
+
