@@ -9,6 +9,7 @@ Autoware is currently installed on:
 ## Run the simulator first:
 ### AWSIM
 [**Quick Start Demo**](https://tier4.github.io/AWSIM/GettingStarted/QuickStartDemo/)
+
 The Beauty has AWSIM installed with the Quick Start Demo.
 
 `cd AWSIM`
@@ -16,6 +17,7 @@ The Beauty has AWSIM installed with the Quick Start Demo.
 `./AWSIM_Demo_x86`
 
 [***Unity Project***](https://tier4.github.io/AWSIM/GettingStarted/SetupUnityProject/)
+
 The Beast has AWSIM installed with the Unity Project. This allows for more customized development rather than the Quick Start demo.
 
 To run:
