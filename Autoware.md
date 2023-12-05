@@ -28,7 +28,7 @@ WIP. See this [issue](https://github.com/orgs/Monash-Connected-Autonomous-Vehicl
 
 ***
 
-Now, run Autoware.
+## Now, run Autoware.
 
 Enter the docker container. Note that <map_path> will vary depending on what map you are trying to load and what simulator you are trying to use. For instance, if you are using AWSIM, then `<map_path>` will be `maps/awsim_map`. The <map_path> should contain a .osm and .pcd file.
 `rocker --nvidia --x11 --user --volume $HOME/autoware --volume $HOME/<map_path> -- ghcr.io/autowarefoundation/autoware-universe:latest-cuda`
