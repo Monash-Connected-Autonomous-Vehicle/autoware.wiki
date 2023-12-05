@@ -31,6 +31,7 @@ WIP. See this [issue](https://github.com/orgs/Monash-Connected-Autonomous-Vehicl
 ## Now, run Autoware.
 
 _Enter the docker container_
+
 `rocker --nvidia --x11 --user --volume $HOME/autoware --volume <map_path> -- ghcr.io/autowarefoundation/autoware-universe:latest-cuda`
 
 Note: 
