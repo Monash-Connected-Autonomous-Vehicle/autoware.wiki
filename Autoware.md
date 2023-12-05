@@ -38,6 +38,8 @@ Note:
 * `<map_path>` will vary depending on what map you are trying to load and what simulator you are trying to use. For instance, if you are using AWSIM, then `<map_path>` will be `$HOME/maps/awsim_map`. The `<map_path>` directory should contain a .osm and .pcd file.
 
 
+
+
 Once inside the docker container, you should see a `~/autoware` directory and a directory for the map which you mounted.
 
 _**Source the workspace:**_
