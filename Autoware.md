@@ -6,7 +6,7 @@ Autoware is currently installed on:
 * The Beauty
 
 # Running Autoware inside Simulation
-Run the simulator first:
+## Run the simulator first:
 ### AWSIM
 [**Quick Start Demo**](https://tier4.github.io/AWSIM/GettingStarted/QuickStartDemo/)
 The Beauty has AWSIM installed with the Quick Start Demo.
