@@ -1,12 +1,12 @@
-## Docker Installation
+# Docker Installation
 The easiest way to install Autoware is through their [Docker Installation](https://autowarefoundation.github.io/autoware-documentation/main/installation/autoware/docker-installation-devel/).
 
 Autoware is currently installed on:
 * The Beast
 * The Beauty
 
-## Running Autoware inside Simulation
-Run the simulator first. 
+# Running Autoware inside Simulation
+Run the simulator first:
 ### AWSIM
 [**Quick Start Demo**](https://tier4.github.io/AWSIM/GettingStarted/QuickStartDemo/)
 The Beauty has AWSIM installed with the Quick Start Demo.
@@ -26,7 +26,10 @@ Make sure to not source ROS2 first!
 ### CARLA
 WIP. See this [issue](https://github.com/orgs/Monash-Connected-Autonomous-Vehicle/projects/8/views/15?pane=issue&itemId=44231187).
 
+***
+
 Now, run Autoware.
+
 Enter the docker container. Note that <map_path> will vary depending on what map you are trying to load and what simulator you are trying to use. For instance, if you are using AWSIM, then `<map_path>` will be `maps/awsim_map`. The <map_path> should contain a .osm and .pcd file.
 `rocker --nvidia --x11 --user --volume $HOME/autoware --volume $HOME/<map_path> -- ghcr.io/autowarefoundation/autoware-universe:latest-cuda`
 
