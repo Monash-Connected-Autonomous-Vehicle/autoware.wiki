@@ -40,7 +40,8 @@ Note:
 
 Once inside the docker container, you should see a `~/autoware` directory and a directory for the map which you mounted.
 
-_**Source the workspace**_
+_**Source the workspace:**_
+
 `cd ~/autoware && source install/setup.bash`
 
 Run Autoware. Note: 
