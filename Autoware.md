@@ -38,19 +38,21 @@ Note:
 * `<map_path>` will vary depending on what map you are trying to load and what simulator you are trying to use. For instance, if you are using AWSIM, then `<map_path>` will be `$HOME/maps/awsim_map`. The `<map_path>` directory should contain a .osm and .pcd file.
 
 
-
-
 Once inside the docker container, you should see a `~/autoware` directory and a directory for the map which you mounted.
 
 _**Source the workspace:**_
 
 `cd ~/autoware && source install/setup.bash`
 
-Run Autoware. Note: 
-* <launch_file> will vary depending on what simulator you are using. For instance, if you using AWSIM, <launch_file> will be `e2e_simulator.launch.xml`.
-* <map_path> will vary depending on what map you are trying to use and what the path is. As of 05-12-23 on the Beast using AWSIM, <map_path> should be `/home/mcav/maps/awsim_map`.
+_**Run Autoware: **_
 
-`ros2 launch autoware_launch <launch_file> vehicle_model:=sample_vehicle sensor_model:=awsim_sensor_kit map_path:=/home/mcav/autoware_map/`
+`ros2 launch autoware_launch <launch_file> vehicle_model:=sample_vehicle sensor_model:=awsim_sensor_kit map_path:=<map_path>`
+
+
+Note: 
+* `<launch_file>` will vary depending on what simulator you are using. For instance, if you using AWSIM, `<launch_file>` will be `e2e_simulator.launch.xml`.
+* `<map_path>` will vary depending on what map you are trying to use and what the path is. As of 05-12-23 on the Beast using AWSIM, `<map_path>` should be `/home/mcav/maps/awsim_map`.
+
 
 Make sure:
 * The launch file is correct for the simulator you are running. 
