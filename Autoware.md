@@ -34,7 +34,7 @@ WIP. See this [issue](https://github.com/orgs/Monash-Connected-Autonomous-Vehicl
 
 **_Enter the docker container_**
 
-`rocker --nvidia --x11 --user --volume $HOME/autoware --volume <map_path> -- ghcr.io/autowarefoundation/autoware-universe:latest-cuda`
+`docker --nvidia --x11 --user --volume $HOME/autoware --volume <map_path> -- ghcr.io/autowarefoundation/autoware-universe:latest-cuda`
 
 Note: 
 * `<map_path>` will vary depending on what map you are trying to load and what simulator you are trying to use. For instance, if you are using AWSIM, then `<map_path>` will be `$HOME/maps/awsim_map`. The `<map_path>` directory should contain a .osm and .pcd file.
@@ -64,5 +64,5 @@ This is most likely because the map directory is invalid. Make sure that `<map_p
 **I am getting errors with ROS2 and missing dependencies??**
 
 This is probably because you are trying to run autoware outside of the docker container. Make sure to first complete this step:
-`rocker --nvidia --x11 --user --volume $HOME/autoware --volume <map_path> -- ghcr.io/autowarefoundation/autoware-universe:latest-cuda`
+`docker --nvidia --x11 --user --volume $HOME/autoware --volume <map_path> -- ghcr.io/autowarefoundation/autoware-universe:latest-cuda`
 
