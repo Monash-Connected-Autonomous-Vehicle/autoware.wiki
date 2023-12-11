@@ -41,8 +41,11 @@ Note:
 
 Once inside the docker container, you should see a `~/autoware` directory and a directory for the map which you mounted.
 
-_**Source the workspace:**_
-`source /opt/ros/humble/setup.bash`
+>[!Note]
+>For the beast, remember to source ROS only in the terminal that you are running Autoware on \
+>`source /opt/ros/humble/setup.bash`
+
+_**After that, source the workspace:**_
 
 `cd ~/autoware && source install/setup.bash`
 
