@@ -48,12 +48,14 @@ _**Source the workspace:**_
 
 _**Run Autoware:**_
 
-`ros2 launch autoware_launch <launch_file> vehicle_model:=sample_vehicle sensor_model:=awsim_sensor_kit map_path:=<map_path>`
+`ros2 launch autoware_launch <launch_file> vehicle_model:=<vehicle_model> sensor_model:=<sensor_model> map_path:=<map_path>`
 
 
 Note: 
 * `<launch_file>` will vary depending on what simulator you are using. For instance, if you using AWSIM, `<launch_file>` will be `e2e_simulator.launch.xml`.
 * `<map_path>` will vary depending on what map you are trying to use and what the path is. As of 05-12-23 on the Beast using AWSIM, `<map_path>` should be `/home/mcav/maps/awsim_map`.
+* `<vehicle_model>` will vary depending on what vehicle setup you are trying to use. Default is `sample_vehicle`.
+* `<sensor_model>` will vary depending on what sensor kit you are trying to use. For AWSIM, use `awsim_sensor_kit`.
 
 # Troubleshooting
 
