@@ -50,6 +50,16 @@ _**Run Autoware:**_
 
 `ros2 launch autoware_launch <launch_file> vehicle_model:=<vehicle_model> sensor_model:=<sensor_model> map_path:=<map_path>`
 
+Parameters
+------
+
+| arg                | values                                    | default           | description                                |
+|--------------------|-------------------------------------------|-------------------|--------------------------------------------|
+| launch_file        | {autoware.launch.xml,e2e_simulator.launch.xml, logging_simulator.launch.xml}                            | env200            | The vehicle under control                  |
+| sd_gps_imu         | {oxts, peak, none}                        | oxts              | The GPS/IMU used                           |
+| sd_speed_source    | {vehicle_can_speed, imu_speed, ndt_speed} | vehicle_can_speed | Input vehicle speed                        |
+| sd_simulation_mode | {true, false}                             | false             | Use on the car or on the Gazebo simulation |
+
 
 Note: 
 * `<launch_file>` will vary depending on what simulator you are using. For instance, if you using AWSIM, `<launch_file>` will be `e2e_simulator.launch.xml`.
