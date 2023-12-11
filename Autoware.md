@@ -12,9 +12,9 @@ Autoware is currently installed on:
 
 The Beauty has AWSIM installed with the Quick Start Demo.
 
-`cd AWSIM`
+`cd awsim`
 
-`./AWSIM_Demo_x86`
+`./AWSIM_Demo.x86_64`
 
 [**Unity Project**](https://tier4.github.io/AWSIM/GettingStarted/SetupUnityProject/)
 
