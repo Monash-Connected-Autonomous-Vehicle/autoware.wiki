@@ -55,17 +55,10 @@ Parameters
 
 | arg                | values                                    | default           | description                                |
 |--------------------|-------------------------------------------|-------------------|--------------------------------------------|
-| launch_file        | {autoware.launch.xml,e2e_simulator.launch.xml, logging_simulator.launch.xml}                            | env200            | The vehicle under control                  |
-| sd_gps_imu         | {oxts, peak, none}                        | oxts              | The GPS/IMU used                           |
-| sd_speed_source    | {vehicle_can_speed, imu_speed, ndt_speed} | vehicle_can_speed | Input vehicle speed                        |
-| sd_simulation_mode | {true, false}                             | false             | Use on the car or on the Gazebo simulation |
-
-
-Note: 
-* `<launch_file>` will vary depending on what simulator you are using. For instance, if you using AWSIM, `<launch_file>` will be `e2e_simulator.launch.xml`.
-* `<map_path>` will vary depending on what map you are trying to use and what the path is. As of 05-12-23 on the Beast using AWSIM, `<map_path>` should be `/home/mcav/maps/awsim_map`.
-* `<vehicle_model>` will vary depending on what vehicle setup you are trying to use. Default is `sample_vehicle`.
-* `<sensor_model>` will vary depending on what sensor kit you are trying to use. For AWSIM, use `awsim_sensor_kit`.
+| launch_file        | {autoware.launch.xml,e2e_simulator.launch.xml, logging_simulator.launch.xml, planning_simulator.launch.xml, pointcloud_container.launch.py}                            | autoware.launch.xml            | The launch file to launch.                  |
+| vehicle_model         | {sample_vehicle}                        | sample_vehicle              | The vehicle model to use.                           |
+| sensor_model    | {sample_sensor_kit, awsim_sensor_kit} | sample_sensor_kit | The suite of sensors to use.                        |
+| map_path | {$HOME/maps/autoware_map, $HOME/maps/awsim_map}                             | null             | The _absolute_ path to the map you want to use. |
 
 # Troubleshooting
 
