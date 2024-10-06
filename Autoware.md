@@ -4,6 +4,7 @@ The easiest way to install Autoware is through their [Docker Installation](https
 Autoware is currently installed on:
 * The Beast
 * The Beauty
+* Twizy's Alienware
 
 # Running Autoware inside Simulation
 ## Run the simulator first:
