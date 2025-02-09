@@ -35,3 +35,6 @@ Setup the environment variables by adding them into your bashrc, which makes sur
 In order to run the node, we run the following command `ros2 launch zed_wrapper zed_camera.launch.py camera_model:=<camera model>`. For our case, since we use the Zed2i Camera, we replace <camera model> with Zed2i as so:
 
 `ros2 launch zed_wrapper zed_camera.launch.py camera_model:=zed2i`
+
+## References
+Instructions based off this [tutorial](https://www.stereolabs.com/docs/ros2)
